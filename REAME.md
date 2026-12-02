@@ -36,3 +36,44 @@ Submission
 Submit your Python scripts for each task: types_and_vars.py, simple_calculator.py, and string_fun.py via a link to a single GitHub repository containing all the files.
 
 Also, include example outputs from running each script (you can copy from the console or take a screenshot and transcribe it) in a README file.
+
+Output:
+type_and_vars.py
+Hello, my name is Billy. I am 58 years old and 1.78 meters tall.
+In 5 years, I will be 63 years old.
+The area of a 5.5 x 2 rectangle is 11.0.
+Age minus 5 is 53.
+Half my age is 29.0.
+The remainder when my age is divided by 3 is 1.
+Hello, Billy!
+Python is fun! Python is fun! 
+
+simple_calculator.py
+Enter the first number: 5
+Enter the second number: 4
+Choose an operation (+, -, *, /): +
+5 + 4 = 9
+
+Enter the first number: 5
+Enter the second number: 4
+Choose an operation (+, -, *, /): -
+5 - 4 = 1
+
+Enter the first number: 5
+Enter the second number: 4
+Choose an operation (+, -, *, /): *
+5 * 4 = 20
+
+Enter the first number: 8
+Enter the second number: 4
+Choose an operation (+, -, *, /): /
+8 / 4 = 2
+
+string_fun.py
+length of the word: 8
+Word in uppercase: FOOTBALL
+Word repeated 3 times: footballfootballfootball
+Word in lowercase: football
+Word reversed: llabtoof
+First letter: f
+Last letter: l
